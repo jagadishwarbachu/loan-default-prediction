@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this academic project, cite the four-person capstone team."
+title: "Loan Default Prediction Using Financial and Demographic Data"
+type: software
+authors:
+  - family-names: Tandra
+    given-names: Lakshmi Chandra Srujan
+    affiliation: "DePaul University, School of Computing"
+  - family-names: Bachu
+    given-names: Jagadishwar
+    affiliation: "DePaul University, School of Computing"
+  - family-names: Mereddy
+    given-names: Venkat Kirit Reddy
+    affiliation: "DePaul University, School of Computing"
+  - family-names: Male
+    given-names: Tharun Kumar Reddy
+    affiliation: "DePaul University, School of Computing"
+version: "1.0.0-portfolio"
+date-released: 2026-08-06

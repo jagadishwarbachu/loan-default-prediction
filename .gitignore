@@ -1,0 +1,20 @@
+.DS_Store
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Original academic files contain team contact information and require consent.
+archive-private/
+
+# Dataset redistribution rights were not preserved in the source materials.
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated model binaries can be large and environment-specific.
+models/
+*.joblib
+*.pkl

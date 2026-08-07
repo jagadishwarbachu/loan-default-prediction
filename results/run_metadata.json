@@ -1,0 +1,23 @@
+{
+  "dataset": "data/raw/Loan_Default.csv",
+  "dataset_md5": "83219ca562954e0f74eb8c9a48a81559",
+  "rows": 148670,
+  "columns": 34,
+  "target": "status",
+  "positive_class": 1,
+  "class_counts": {
+    "0": 112031,
+    "1": 36639
+  },
+  "random_state": 42,
+  "excluded_features": {
+    "id": "record identifier",
+    "year": "constant in the supplied data",
+    "rate_of_interest": "missing for 99.45% of defaults and 0% of non-defaults",
+    "interest_rate_spread": "missing for 100% of defaults and 0% of non-defaults",
+    "upfront_charges": "missing for 99.58% of defaults",
+    "property_value": "large target-linked missingness gap",
+    "ltv": "same target-linked availability pattern as property value",
+    "dtir1": "large target-linked missingness gap"
+  }
+}
